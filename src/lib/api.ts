@@ -1,5 +1,5 @@
 // src/lib/api.ts
-import wordsJson from '../data/words.json'
+import wordsJson from '../../data/words.json'
 
 type JsonWord = {
   word: string
