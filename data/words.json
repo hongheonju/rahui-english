@@ -1,0 +1,3182 @@
+{
+  "01. 몸": {
+    "category_id": "01. 몸",
+    "category_name": "01. 몸",
+    "words": [
+      {
+        "word": "hair",
+        "meaning": "머리카락",
+        "level": 1
+      },
+      {
+        "word": "brain",
+        "meaning": "뇌",
+        "level": 1
+      },
+      {
+        "word": "shoulder",
+        "meaning": "어깨",
+        "level": 1
+      },
+      {
+        "word": "arm",
+        "meaning": "팔",
+        "level": 1
+      },
+      {
+        "word": "heart",
+        "meaning": "심장, 마음",
+        "level": 1
+      },
+      {
+        "word": "finger",
+        "meaning": "손가락",
+        "level": 1
+      },
+      {
+        "word": "leg",
+        "meaning": "다리",
+        "level": 1
+      },
+      {
+        "word": "muscle",
+        "meaning": "근육",
+        "level": 1
+      },
+      {
+        "word": "health",
+        "meaning": "건강",
+        "level": 1
+      },
+      {
+        "word": "hurt",
+        "meaning": "다치다",
+        "level": 1
+      },
+      {
+        "word": "skin",
+        "meaning": "피부",
+        "level": 1
+      },
+      {
+        "word": "blood",
+        "meaning": "피부",
+        "level": 1
+      },
+      {
+        "word": "bone",
+        "meaning": "뼈",
+        "level": 1
+      },
+      {
+        "word": "fever",
+        "meaning": "열",
+        "level": 1
+      },
+      {
+        "word": "headache",
+        "meaning": "두통",
+        "level": 1
+      },
+      {
+        "word": "toothache",
+        "meaning": "치통",
+        "level": 1
+      },
+      {
+        "word": "stomachache",
+        "meaning": "복통",
+        "level": 1
+      },
+      {
+        "word": "condition",
+        "meaning": "상태, 컨디션",
+        "level": 1
+      },
+      {
+        "word": "medicine",
+        "meaning": "약",
+        "level": 1
+      },
+      {
+        "word": "health",
+        "meaning": "치료하다",
+        "level": 1
+      }
+    ]
+  },
+  "02. 감정": {
+    "category_id": "02. 감정",
+    "category_name": "02. 감정",
+    "words": [
+      {
+        "word": "smile",
+        "meaning": "웃다, 미소",
+        "level": 1
+      },
+      {
+        "word": "laugh",
+        "meaning": "웃다",
+        "level": 1
+      },
+      {
+        "word": "thank",
+        "meaning": "감사하다",
+        "level": 1
+      },
+      {
+        "word": "worry",
+        "meaning": "걱정하다",
+        "level": 1
+      },
+      {
+        "word": "cry",
+        "meaning": "울다",
+        "level": 1
+      },
+      {
+        "word": "tear",
+        "meaning": "눈물",
+        "level": 1
+      },
+      {
+        "word": "complain",
+        "meaning": "불평하다",
+        "level": 1
+      },
+      {
+        "word": "apologize",
+        "meaning": "사과하다",
+        "level": 1
+      },
+      {
+        "word": "glad",
+        "meaning": "기쁜",
+        "level": 1
+      },
+      {
+        "word": "upset",
+        "meaning": "화난, 속상한",
+        "level": 1
+      },
+      {
+        "word": "afraid",
+        "meaning": "두려워하는",
+        "level": 1
+      },
+      {
+        "word": "bored",
+        "meaning": "지루해하는",
+        "level": 1
+      },
+      {
+        "word": "friendly",
+        "meaning": "다정한",
+        "level": 1
+      },
+      {
+        "word": "excited",
+        "meaning": "신이 난",
+        "level": 1
+      },
+      {
+        "word": "scared",
+        "meaning": "무서워하는",
+        "level": 1
+      },
+      {
+        "word": "surprised",
+        "meaning": "놀란",
+        "level": 1
+      },
+      {
+        "word": "nervous",
+        "meaning": "불안해하는",
+        "level": 1
+      },
+      {
+        "word": "curious",
+        "meaning": "궁금한",
+        "level": 1
+      },
+      {
+        "word": "feeling",
+        "meaning": "느낌",
+        "level": 1
+      },
+      {
+        "word": "expression",
+        "meaning": "표현",
+        "level": 1
+      }
+    ]
+  },
+  "03. 생각": {
+    "category_id": "03. 생각",
+    "category_name": "03. 생각",
+    "words": [
+      {
+        "word": "think",
+        "meaning": "생각하다",
+        "level": 1
+      },
+      {
+        "word": "plan",
+        "meaning": "계획하다",
+        "level": 1
+      },
+      {
+        "word": "wish",
+        "meaning": "바라다",
+        "level": 1
+      },
+      {
+        "word": "want",
+        "meaning": "원하다",
+        "level": 1
+      },
+      {
+        "word": "hope",
+        "meaning": "희망하다",
+        "level": 1
+      },
+      {
+        "word": "know",
+        "meaning": "알다",
+        "level": 1
+      },
+      {
+        "word": "idea",
+        "meaning": "생각하다",
+        "level": 1
+      },
+      {
+        "word": "imagine",
+        "meaning": "상상하다",
+        "level": 1
+      },
+      {
+        "word": "understand",
+        "meaning": "이해하다",
+        "level": 1
+      },
+      {
+        "word": "agree",
+        "meaning": "동의하다",
+        "level": 1
+      },
+      {
+        "word": "believe",
+        "meaning": "믿다",
+        "level": 1
+      },
+      {
+        "word": "wonder",
+        "meaning": "궁금하다",
+        "level": 1
+      },
+      {
+        "word": "right",
+        "meaning": "맞는, 오른쪽의",
+        "level": 1
+      },
+      {
+        "word": "wrong",
+        "meaning": "틀린, 잘못된",
+        "level": 1
+      },
+      {
+        "word": "fair",
+        "meaning": "공정한",
+        "level": 1
+      },
+      {
+        "word": "easy",
+        "meaning": "쉬운",
+        "level": 1
+      },
+      {
+        "word": "difficult",
+        "meaning": "어려운",
+        "level": 1
+      },
+      {
+        "word": "perfect",
+        "meaning": "완벽한",
+        "level": 1
+      },
+      {
+        "word": "doubt",
+        "meaning": "의심하다, 의심",
+        "level": 1
+      },
+      {
+        "word": "decide",
+        "meaning": "결정하다",
+        "level": 1
+      }
+    ]
+  },
+  "04. 사람들과 직업": {
+    "category_id": "04. 사람들과 직업",
+    "category_name": "04. 사람들과 직업",
+    "words": [
+      {
+        "word": "child",
+        "meaning": "아이",
+        "level": 1
+      },
+      {
+        "word": "teenager",
+        "meaning": "십 대",
+        "level": 1
+      },
+      {
+        "word": "adult",
+        "meaning": "어른",
+        "level": 1
+      },
+      {
+        "word": "cousin",
+        "meaning": "사촌",
+        "level": 1
+      },
+      {
+        "word": "parent",
+        "meaning": "부모",
+        "level": 1
+      },
+      {
+        "word": "person",
+        "meaning": "사람",
+        "level": 1
+      },
+      {
+        "word": "neighbor",
+        "meaning": "이웃",
+        "level": 1
+      },
+      {
+        "word": "stranger",
+        "meaning": "낯선 사람",
+        "level": 1
+      },
+      {
+        "word": "group",
+        "meaning": "그룹",
+        "level": 1
+      },
+      {
+        "word": "driver",
+        "meaning": "운전자",
+        "level": 1
+      },
+      {
+        "word": "scientist",
+        "meaning": "과학자",
+        "level": 1
+      },
+      {
+        "word": "actor",
+        "meaning": "배우",
+        "level": 1
+      },
+      {
+        "word": "chef",
+        "meaning": "주방장",
+        "level": 1
+      },
+      {
+        "word": "musician",
+        "meaning": "음악가",
+        "level": 1
+      },
+      {
+        "word": "engineer",
+        "meaning": "기술자",
+        "level": 1
+      },
+      {
+        "word": "artist",
+        "meaning": "화가, 예술가",
+        "level": 1
+      },
+      {
+        "word": "reporter",
+        "meaning": "기자",
+        "level": 1
+      },
+      {
+        "word": "writer",
+        "meaning": "작가",
+        "level": 1
+      },
+      {
+        "word": "police officer",
+        "meaning": "경찰관",
+        "level": 1
+      },
+      {
+        "word": "dentist",
+        "meaning": "치과의사",
+        "level": 1
+      }
+    ]
+  },
+  "05. 집": {
+    "category_id": "05. 집",
+    "category_name": "05. 집",
+    "words": [
+      {
+        "word": "clean",
+        "meaning": "청소하다, 깨끗한",
+        "level": 1
+      },
+      {
+        "word": "messy",
+        "meaning": "지저분한",
+        "level": 1
+      },
+      {
+        "word": "bedroom",
+        "meaning": "침실",
+        "level": 1
+      },
+      {
+        "word": "light",
+        "meaning": "불빛, 밝은, 가벼운",
+        "level": 1
+      },
+      {
+        "word": "curtain",
+        "meaning": "커튼",
+        "level": 1
+      },
+      {
+        "word": "rest",
+        "meaning": "쉬다",
+        "level": 1
+      },
+      {
+        "word": "bathroom",
+        "meaning": "화장실",
+        "level": 1
+      },
+      {
+        "word": "bathroom",
+        "meaning": "목욕, 욕조",
+        "level": 1
+      },
+      {
+        "word": "shower",
+        "meaning": "샤워",
+        "level": 1
+      },
+      {
+        "word": "living room",
+        "meaning": "거실",
+        "level": 1
+      },
+      {
+        "word": "basement",
+        "meaning": "지하실",
+        "level": 1
+      },
+      {
+        "word": "bookshelf",
+        "meaning": "책장",
+        "level": 1
+      },
+      {
+        "word": "yard",
+        "meaning": "마당",
+        "level": 1
+      },
+      {
+        "word": "grass",
+        "meaning": "잔디",
+        "level": 1
+      },
+      {
+        "word": "kitchen",
+        "meaning": "무엌",
+        "level": 1
+      },
+      {
+        "word": "stove",
+        "meaning": "난로",
+        "level": 1
+      },
+      {
+        "word": "sink",
+        "meaning": "싱크대",
+        "level": 1
+      },
+      {
+        "word": "washing machine",
+        "meaning": "세탁기",
+        "level": 1
+      },
+      {
+        "word": "refrigerator",
+        "meaning": "냉장고",
+        "level": 1
+      },
+      {
+        "word": "furniture",
+        "meaning": "가구",
+        "level": 1
+      }
+    ]
+  },
+  "06. 학교": {
+    "category_id": "06. 학교",
+    "category_name": "06. 학교",
+    "words": [
+      {
+        "word": "ask",
+        "meaning": "묻다",
+        "level": 1
+      },
+      {
+        "word": "answer",
+        "meaning": "대답하다",
+        "level": 1
+      },
+      {
+        "word": "question",
+        "meaning": "질문",
+        "level": 1
+      },
+      {
+        "word": "learn",
+        "meaning": "배우다",
+        "level": 1
+      },
+      {
+        "word": "classmate",
+        "meaning": "반 친구",
+        "level": 1
+      },
+      {
+        "word": "locker",
+        "meaning": "사물함",
+        "level": 1
+      },
+      {
+        "word": "late",
+        "meaning": "늦은",
+        "level": 1
+      },
+      {
+        "word": "absent",
+        "meaning": "결석한",
+        "level": 1
+      },
+      {
+        "word": "exam",
+        "meaning": "시험",
+        "level": 1
+      },
+      {
+        "word": "pass",
+        "meaning": "합격하다",
+        "level": 1
+      },
+      {
+        "word": "fail",
+        "meaning": "떨어지다",
+        "level": 1
+      },
+      {
+        "word": "explain",
+        "meaning": "설명하다",
+        "level": 1
+      },
+      {
+        "word": "concentrate",
+        "meaning": "집중하다",
+        "level": 1
+      },
+      {
+        "word": "club",
+        "meaning": "동아리",
+        "level": 1
+      },
+      {
+        "word": "gym",
+        "meaning": "체육관",
+        "level": 1
+      },
+      {
+        "word": "field trip",
+        "meaning": "현장 학습",
+        "level": 1
+      },
+      {
+        "word": "vacation",
+        "meaning": "방학",
+        "level": 1
+      },
+      {
+        "word": "elementary school",
+        "meaning": "초등학교",
+        "level": 1
+      },
+      {
+        "word": "middle school",
+        "meaning": "중학교",
+        "level": 1
+      },
+      {
+        "word": "high school",
+        "meaning": "고등학교",
+        "level": 1
+      }
+    ]
+  },
+  "07. 과목과 학년": {
+    "category_id": "07. 과목과 학년",
+    "category_name": "07. 과목과 학년",
+    "words": [
+      {
+        "word": "favorite",
+        "meaning": "가장 좋아하는",
+        "level": 1
+      },
+      {
+        "word": "subject",
+        "meaning": "과목",
+        "level": 1
+      },
+      {
+        "word": "musician",
+        "meaning": "음악가",
+        "level": 1
+      },
+      {
+        "word": "English",
+        "meaning": "영어",
+        "level": 1
+      },
+      {
+        "word": "artist",
+        "meaning": "미술",
+        "level": 1
+      },
+      {
+        "word": "science",
+        "meaning": "과학자",
+        "level": 1
+      },
+      {
+        "word": "math",
+        "meaning": "수학",
+        "level": 1
+      },
+      {
+        "word": "history",
+        "meaning": "역사",
+        "level": 1
+      },
+      {
+        "word": "P.E.",
+        "meaning": "체육관",
+        "level": 1
+      },
+      {
+        "word": "Korean",
+        "meaning": "한국어",
+        "level": 1
+      },
+      {
+        "word": "grade",
+        "meaning": "학년, 성적",
+        "level": 1
+      },
+      {
+        "word": "first",
+        "meaning": "첫째의",
+        "level": 1
+      },
+      {
+        "word": "second",
+        "meaning": "둘째의",
+        "level": 1
+      },
+      {
+        "word": "third",
+        "meaning": "셋째의",
+        "level": 1
+      },
+      {
+        "word": "fourth",
+        "meaning": "넷째의",
+        "level": 1
+      },
+      {
+        "word": "fifth",
+        "meaning": "다섯째의",
+        "level": 1
+      },
+      {
+        "word": "sixth",
+        "meaning": "여섯째의",
+        "level": 1
+      },
+      {
+        "word": "homeroom teacher",
+        "meaning": "담임선생님",
+        "level": 1
+      },
+      {
+        "word": "enter",
+        "meaning": "입학하다",
+        "level": 1
+      },
+      {
+        "word": "graduate",
+        "meaning": "졸업하다",
+        "level": 1
+      }
+    ]
+  },
+  "08. 음식": {
+    "category_id": "08. 음식",
+    "category_name": "08. 음식",
+    "words": [
+      {
+        "word": "breakfast",
+        "meaning": "아침 식사",
+        "level": 1
+      },
+      {
+        "word": "lunch",
+        "meaning": "점심 식사",
+        "level": 1
+      },
+      {
+        "word": "dinner",
+        "meaning": "저녁 식사",
+        "level": 1
+      },
+      {
+        "word": "snack",
+        "meaning": "간식",
+        "level": 1
+      },
+      {
+        "word": "thirsty",
+        "meaning": "목마른",
+        "level": 1
+      },
+      {
+        "word": "cook",
+        "meaning": "요리하다, 요리사",
+        "level": 1
+      },
+      {
+        "word": "bake",
+        "meaning": "굽다",
+        "level": 1
+      },
+      {
+        "word": "fry",
+        "meaning": "튀기다",
+        "level": 1
+      },
+      {
+        "word": "meat",
+        "meaning": "고기",
+        "level": 1
+      },
+      {
+        "word": "vegetable",
+        "meaning": "야채",
+        "level": 1
+      },
+      {
+        "word": "fruit",
+        "meaning": "과일",
+        "level": 1
+      },
+      {
+        "word": "noodle",
+        "meaning": "면",
+        "level": 1
+      },
+      {
+        "word": "rice",
+        "meaning": "쌀, 밥",
+        "level": 1
+      },
+      {
+        "word": "sweet",
+        "meaning": "달콤한",
+        "level": 1
+      },
+      {
+        "word": "selicious",
+        "meaning": "맛있는",
+        "level": 1
+      },
+      {
+        "word": "fresh",
+        "meaning": "신선한",
+        "level": 1
+      },
+      {
+        "word": "sugar",
+        "meaning": "설탕",
+        "level": 1
+      },
+      {
+        "word": "salt",
+        "meaning": "소금",
+        "level": 1
+      },
+      {
+        "word": "oil",
+        "meaning": "기름",
+        "level": 1
+      },
+      {
+        "word": "fast food",
+        "meaning": "패스트푸드",
+        "level": 1
+      }
+    ]
+  },
+  "09. 교통수단": {
+    "category_id": "09. 교통수단",
+    "category_name": "09. 교통수단",
+    "words": [
+      {
+        "word": "boat",
+        "meaning": "보트",
+        "level": 1
+      },
+      {
+        "word": "truck",
+        "meaning": "트럭",
+        "level": 1
+      },
+      {
+        "word": "helicopter",
+        "meaning": "헬리콥터",
+        "level": 1
+      },
+      {
+        "word": "road",
+        "meaning": "도로",
+        "level": 1
+      },
+      {
+        "word": "bus stop",
+        "meaning": "버스정류장",
+        "level": 1
+      },
+      {
+        "word": "station",
+        "meaning": "역사",
+        "level": 1
+      },
+      {
+        "word": "crosswalk",
+        "meaning": "횡단보도",
+        "level": 1
+      },
+      {
+        "word": "corner",
+        "meaning": "모퉁이",
+        "level": 1
+      },
+      {
+        "word": "driver",
+        "meaning": "운전하다",
+        "level": 1
+      },
+      {
+        "word": "ride",
+        "meaning": "타다",
+        "level": 1
+      },
+      {
+        "word": "seatbelt",
+        "meaning": "안전벨트",
+        "level": 1
+      },
+      {
+        "word": "helmet",
+        "meaning": "헬멧",
+        "level": 1
+      },
+      {
+        "word": "fast food",
+        "meaning": "빠른",
+        "level": 1
+      },
+      {
+        "word": "slow",
+        "meaning": "느린",
+        "level": 1
+      },
+      {
+        "word": "safe",
+        "meaning": "안전한",
+        "level": 1
+      },
+      {
+        "word": "dangerous",
+        "meaning": "위험한",
+        "level": 1
+      },
+      {
+        "word": "traffic light",
+        "meaning": "신호등",
+        "level": 1
+      },
+      {
+        "word": "accident",
+        "meaning": "사고",
+        "level": 1
+      },
+      {
+        "word": "highway",
+        "meaning": "고속도로",
+        "level": 1
+      },
+      {
+        "word": "speed",
+        "meaning": "속도",
+        "level": 1
+      }
+    ]
+  },
+  "10. 쇼핑": {
+    "category_id": "10. 쇼핑",
+    "category_name": "10. 쇼핑",
+    "words": [
+      {
+        "word": "need",
+        "meaning": "필요로 하다",
+        "level": 1
+      },
+      {
+        "word": "look for",
+        "meaning": "~을 찾다",
+        "level": 1
+      },
+      {
+        "word": "free",
+        "meaning": "무료의, 자유로운",
+        "level": 1
+      },
+      {
+        "word": "pay",
+        "meaning": "지불하다",
+        "level": 1
+      },
+      {
+        "word": "cost",
+        "meaning": "가격, 비용",
+        "level": 1
+      },
+      {
+        "word": "spend",
+        "meaning": "돈을 쓰다, 시간을 보내다",
+        "level": 1
+      },
+      {
+        "word": "sheap",
+        "meaning": "값이 싼",
+        "level": 1
+      },
+      {
+        "word": "expensive",
+        "meaning": "비싼",
+        "level": 1
+      },
+      {
+        "word": "discount",
+        "meaning": "할인",
+        "level": 1
+      },
+      {
+        "word": "pick",
+        "meaning": "고르다",
+        "level": 1
+      },
+      {
+        "word": "cash",
+        "meaning": "현금",
+        "level": 1
+      },
+      {
+        "word": "credit card",
+        "meaning": "신용카드",
+        "level": 1
+      },
+      {
+        "word": "shopping mall",
+        "meaning": "쇼핑몰",
+        "level": 1
+      },
+      {
+        "word": "clerk",
+        "meaning": "점원",
+        "level": 1
+      },
+      {
+        "word": "order",
+        "meaning": "주문하다, 주문",
+        "level": 1
+      },
+      {
+        "word": "bill",
+        "meaning": "청구서",
+        "level": 1
+      },
+      {
+        "word": "purchase",
+        "meaning": "구입하다",
+        "level": 1
+      },
+      {
+        "word": "customer",
+        "meaning": "손님",
+        "level": 1
+      },
+      {
+        "word": "plastic bag",
+        "meaning": "비닐봉지",
+        "level": 1
+      },
+      {
+        "word": "receipt",
+        "meaning": "영수증",
+        "level": 1
+      }
+    ]
+  },
+  "11. 수와 양": {
+    "category_id": "11. 수와 양",
+    "category_name": "11. 수와 양",
+    "words": [
+      {
+        "word": "zero",
+        "meaning": "영",
+        "level": 1
+      },
+      {
+        "word": "eleven",
+        "meaning": "열하나",
+        "level": 1
+      },
+      {
+        "word": "twelve",
+        "meaning": "열둘",
+        "level": 1
+      },
+      {
+        "word": "thirteen",
+        "meaning": "열셋",
+        "level": 1
+      },
+      {
+        "word": "twenty",
+        "meaning": "스물",
+        "level": 1
+      },
+      {
+        "word": "thirty",
+        "meaning": "서른",
+        "level": 1
+      },
+      {
+        "word": "forty",
+        "meaning": "마흔",
+        "level": 1
+      },
+      {
+        "word": "many",
+        "meaning": "(수가) 많은",
+        "level": 1
+      },
+      {
+        "word": "much",
+        "meaning": "(양이) 많은",
+        "level": 1
+      },
+      {
+        "word": "more",
+        "meaning": "더 많은",
+        "level": 1
+      },
+      {
+        "word": "some",
+        "meaning": "약간의",
+        "level": 1
+      },
+      {
+        "word": "half",
+        "meaning": "절반",
+        "level": 1
+      },
+      {
+        "word": "enough",
+        "meaning": "충분한",
+        "level": 1
+      },
+      {
+        "word": "total",
+        "meaning": "합계",
+        "level": 1
+      },
+      {
+        "word": "count",
+        "meaning": "세다",
+        "level": 1
+      },
+      {
+        "word": "add",
+        "meaning": "더하다",
+        "level": 1
+      },
+      {
+        "word": "number",
+        "meaning": "숫자",
+        "level": 1
+      },
+      {
+        "word": "hundred",
+        "meaning": "백",
+        "level": 1
+      },
+      {
+        "word": "thousand",
+        "meaning": "천",
+        "level": 1
+      },
+      {
+        "word": "milion",
+        "meaning": "백만",
+        "level": 1
+      }
+    ]
+  },
+  "12. 취미와 레저": {
+    "category_id": "12. 취미와 레저",
+    "category_name": "12. 취미와 레저",
+    "words": [
+      {
+        "word": "hobby",
+        "meaning": "취미",
+        "level": 1
+      },
+      {
+        "word": "like",
+        "meaning": "좋아하다",
+        "level": 1
+      },
+      {
+        "word": "enjoy",
+        "meaning": "즐기다",
+        "level": 1
+      },
+      {
+        "word": "movie",
+        "meaning": "영화",
+        "level": 1
+      },
+      {
+        "word": "game",
+        "meaning": "게임",
+        "level": 1
+      },
+      {
+        "word": "sing",
+        "meaning": "노래하다",
+        "level": 1
+      },
+      {
+        "word": "dance",
+        "meaning": "춤",
+        "level": 1
+      },
+      {
+        "word": "draw",
+        "meaning": "그리다",
+        "level": 1
+      },
+      {
+        "word": "swim",
+        "meaning": "수영하다",
+        "level": 1
+      },
+      {
+        "word": "climb",
+        "meaning": "오르다",
+        "level": 1
+      },
+      {
+        "word": "collect",
+        "meaning": "모으다",
+        "level": 1
+      },
+      {
+        "word": "free time",
+        "meaning": "자유시간",
+        "level": 1
+      },
+      {
+        "word": "exciting",
+        "meaning": "신나는",
+        "level": 1
+      },
+      {
+        "word": "fun",
+        "meaning": "재미",
+        "level": 1
+      },
+      {
+        "word": "adventure",
+        "meaning": "모험",
+        "level": 1
+      },
+      {
+        "word": "sports",
+        "meaning": "스포츠",
+        "level": 1
+      },
+      {
+        "word": "hike",
+        "meaning": "하이킹을 가다",
+        "level": 1
+      },
+      {
+        "word": "indoor",
+        "meaning": "실내의",
+        "level": 1
+      },
+      {
+        "word": "outdoor",
+        "meaning": "야외의",
+        "level": 1
+      },
+      {
+        "word": "activity",
+        "meaning": "활동",
+        "level": 1
+      }
+    ]
+  },
+  "13. 스포츠": {
+    "category_id": "13. 스포츠",
+    "category_name": "13. 스포츠",
+    "words": [
+      {
+        "word": "throw",
+        "meaning": "던지다",
+        "level": 1
+      },
+      {
+        "word": "kick",
+        "meaning": "차다",
+        "level": 1
+      },
+      {
+        "word": "shoot",
+        "meaning": "슛을 하다",
+        "level": 1
+      },
+      {
+        "word": "player",
+        "meaning": "운동선수",
+        "level": 1
+      },
+      {
+        "word": "race",
+        "meaning": "경주",
+        "level": 1
+      },
+      {
+        "word": "soccer",
+        "meaning": "축구",
+        "level": 1
+      },
+      {
+        "word": "tennis",
+        "meaning": "테니스",
+        "level": 1
+      },
+      {
+        "word": "baseball",
+        "meaning": "야구",
+        "level": 1
+      },
+      {
+        "word": "basketball",
+        "meaning": "농구",
+        "level": 1
+      },
+      {
+        "word": "badminton",
+        "meaning": "배드민턴",
+        "level": 1
+      },
+      {
+        "word": "jump rope",
+        "meaning": "줄넘기",
+        "level": 1
+      },
+      {
+        "word": "exercise",
+        "meaning": "운동선수",
+        "level": 1
+      },
+      {
+        "word": "sweat",
+        "meaning": "땀",
+        "level": 1
+      },
+      {
+        "word": "practice",
+        "meaning": "연습",
+        "level": 1
+      },
+      {
+        "word": "score",
+        "meaning": "득점",
+        "level": 1
+      },
+      {
+        "word": "target",
+        "meaning": "표적, 목표",
+        "level": 1
+      },
+      {
+        "word": "win",
+        "meaning": "이기다",
+        "level": 1
+      },
+      {
+        "word": "lose",
+        "meaning": "지다",
+        "level": 1
+      },
+      {
+        "word": "goal",
+        "meaning": "골",
+        "level": 1
+      },
+      {
+        "word": "compete",
+        "meaning": "경쟁하다",
+        "level": 1
+      }
+    ]
+  },
+  "14. 도시": {
+    "category_id": "14. 도시",
+    "category_name": "14. 도시",
+    "words": [
+      {
+        "word": "town",
+        "meaning": "소도시",
+        "level": 1
+      },
+      {
+        "word": "area",
+        "meaning": "지역",
+        "level": 1
+      },
+      {
+        "word": "city",
+        "meaning": "도시",
+        "level": 1
+      },
+      {
+        "word": "street",
+        "meaning": "거리",
+        "level": 1
+      },
+      {
+        "word": "block",
+        "meaning": "구역",
+        "level": 1
+      },
+      {
+        "word": "building",
+        "meaning": "건물",
+        "level": 1
+      },
+      {
+        "word": "live",
+        "meaning": "살다",
+        "level": 1
+      },
+      {
+        "word": "move",
+        "meaning": "이동하다",
+        "level": 1
+      },
+      {
+        "word": "local",
+        "meaning": "지역의",
+        "level": 1
+      },
+      {
+        "word": "crowded",
+        "meaning": "붐비는",
+        "level": 1
+      },
+      {
+        "word": "busy",
+        "meaning": "바쁜",
+        "level": 1
+      },
+      {
+        "word": "exhibit",
+        "meaning": "전시하다",
+        "level": 1
+      },
+      {
+        "word": "concert",
+        "meaning": "콘서트",
+        "level": 1
+      },
+      {
+        "word": "city hall",
+        "meaning": "시청",
+        "level": 1
+      },
+      {
+        "word": "map",
+        "meaning": "지도",
+        "level": 1
+      },
+      {
+        "word": "traffic jam",
+        "meaning": "교통체증",
+        "level": 1
+      },
+      {
+        "word": "apartment",
+        "meaning": "아파트",
+        "level": 1
+      },
+      {
+        "word": "skyscraper",
+        "meaning": "고층 빌딩",
+        "level": 1
+      },
+      {
+        "word": "tower",
+        "meaning": "타워",
+        "level": 1
+      },
+      {
+        "word": "bridge",
+        "meaning": "다리",
+        "level": 1
+      }
+    ]
+  },
+  "15. 휴가와 여행": {
+    "category_id": "15. 휴가와 여행",
+    "category_name": "15. 휴가와 여행",
+    "words": [
+      {
+        "word": "picnic",
+        "meaning": "소풍",
+        "level": 1
+      },
+      {
+        "word": "travel",
+        "meaning": "여행하다",
+        "level": 1
+      },
+      {
+        "word": "visit",
+        "meaning": "방문하다",
+        "level": 1
+      },
+      {
+        "word": "relax",
+        "meaning": "쉬다",
+        "level": 1
+      },
+      {
+        "word": "campfire",
+        "meaning": "캠프파이어",
+        "level": 1
+      },
+      {
+        "word": "place",
+        "meaning": "장소",
+        "level": 1
+      },
+      {
+        "word": "sail",
+        "meaning": "향해하다",
+        "level": 1
+      },
+      {
+        "word": "surf",
+        "meaning": "서핑하다",
+        "level": 1
+      },
+      {
+        "word": "wave",
+        "meaning": "파도",
+        "level": 1
+      },
+      {
+        "word": "beach",
+        "meaning": "해변",
+        "level": 1
+      },
+      {
+        "word": "weekend",
+        "meaning": "주말",
+        "level": 1
+      },
+      {
+        "word": "hotel",
+        "meaning": "호텔",
+        "level": 1
+      },
+      {
+        "word": "holiday",
+        "meaning": "공휴일",
+        "level": 1
+      },
+      {
+        "word": "memory",
+        "meaning": "기억",
+        "level": 1
+      },
+      {
+        "word": "experience",
+        "meaning": "경험",
+        "level": 1
+      },
+      {
+        "word": "passport",
+        "meaning": "여권",
+        "level": 1
+      },
+      {
+        "word": "stay",
+        "meaning": "머무르다",
+        "level": 1
+      },
+      {
+        "word": "reserve",
+        "meaning": "예약하다",
+        "level": 1
+      },
+      {
+        "word": "arrive",
+        "meaning": "도착하다",
+        "level": 1
+      },
+      {
+        "word": "cancel",
+        "meaning": "취소하다",
+        "level": 1
+      }
+    ]
+  },
+  "16. 이벤트와 기념일": {
+    "category_id": "16. 이벤트와 기념일",
+    "category_name": "16. 이벤트와 기념일",
+    "words": [
+      {
+        "word": "party",
+        "meaning": "파티",
+        "level": 1
+      },
+      {
+        "word": "gift",
+        "meaning": "선물",
+        "level": 1
+      },
+      {
+        "word": "invite",
+        "meaning": "초대하다",
+        "level": 1
+      },
+      {
+        "word": "guest",
+        "meaning": "손님",
+        "level": 1
+      },
+      {
+        "word": "card",
+        "meaning": "카드",
+        "level": 1
+      },
+      {
+        "word": "candle",
+        "meaning": "양초",
+        "level": 1
+      },
+      {
+        "word": "present",
+        "meaning": "선물",
+        "level": 1
+      },
+      {
+        "word": "date",
+        "meaning": "날짜",
+        "level": 1
+      },
+      {
+        "word": "special",
+        "meaning": "특별한",
+        "level": 1
+      },
+      {
+        "word": "balloon",
+        "meaning": "풍선",
+        "level": 1
+      },
+      {
+        "word": "birthday",
+        "meaning": "생일",
+        "level": 1
+      },
+      {
+        "word": "wedding",
+        "meaning": "결혼식",
+        "level": 1
+      },
+      {
+        "word": "couple",
+        "meaning": "커플",
+        "level": 1
+      },
+      {
+        "word": "magic",
+        "meaning": "마법",
+        "level": 1
+      },
+      {
+        "word": "festival",
+        "meaning": "축제",
+        "level": 1
+      },
+      {
+        "word": "together",
+        "meaning": "함께",
+        "level": 1
+      },
+      {
+        "word": "crowd",
+        "meaning": "사람들, 군중",
+        "level": 1
+      },
+      {
+        "word": "photograph",
+        "meaning": "사진",
+        "level": 1
+      },
+      {
+        "word": "costume",
+        "meaning": "의상",
+        "level": 1
+      },
+      {
+        "word": "congratulate",
+        "meaning": "축하하다",
+        "level": 1
+      }
+    ]
+  },
+  "17. 자연": {
+    "category_id": "17. 자연",
+    "category_name": "17. 자연",
+    "words": [
+      {
+        "word": "sand",
+        "meaning": "모래",
+        "level": 1
+      },
+      {
+        "word": "desert",
+        "meaning": "사막",
+        "level": 1
+      },
+      {
+        "word": "forest",
+        "meaning": "숲",
+        "level": 1
+      },
+      {
+        "word": "leaf",
+        "meaning": "잎",
+        "level": 1
+      },
+      {
+        "word": "soil",
+        "meaning": "흙",
+        "level": 1
+      },
+      {
+        "word": "cliff",
+        "meaning": "절벽",
+        "level": 1
+      },
+      {
+        "word": "island",
+        "meaning": "섬",
+        "level": 1
+      },
+      {
+        "word": "ocean",
+        "meaning": "바다",
+        "level": 1
+      },
+      {
+        "word": "fog",
+        "meaning": "안개",
+        "level": 1
+      },
+      {
+        "word": "storm",
+        "meaning": "폭풍",
+        "level": 1
+      },
+      {
+        "word": "flood",
+        "meaning": "홍수",
+        "level": 1
+      },
+      {
+        "word": "nature",
+        "meaning": "자연",
+        "level": 1
+      },
+      {
+        "word": "season",
+        "meaning": "계절",
+        "level": 1
+      },
+      {
+        "word": "South Pole",
+        "meaning": "남극",
+        "level": 1
+      },
+      {
+        "word": "North Pole",
+        "meaning": "북극",
+        "level": 1
+      },
+      {
+        "word": "iceberg",
+        "meaning": "빙산",
+        "level": 1
+      },
+      {
+        "word": "climate",
+        "meaning": "기후",
+        "level": 1
+      },
+      {
+        "word": "weather",
+        "meaning": "날씨",
+        "level": 1
+      },
+      {
+        "word": "forecast",
+        "meaning": "예보",
+        "level": 1
+      },
+      {
+        "word": "atmosphere",
+        "meaning": "대기",
+        "level": 1
+      }
+    ]
+  },
+  "18. 동물": {
+    "category_id": "18. 동물",
+    "category_name": "18. 동물",
+    "words": [
+      {
+        "word": "bird",
+        "meaning": "새",
+        "level": 1
+      },
+      {
+        "word": "zebra",
+        "meaning": "얼룩말",
+        "level": 1
+      },
+      {
+        "word": "elephant",
+        "meaning": "코끼리",
+        "level": 1
+      },
+      {
+        "word": "bee",
+        "meaning": "벌",
+        "level": 1
+      },
+      {
+        "word": "wolf",
+        "meaning": "늑대",
+        "level": 1
+      },
+      {
+        "word": "giraffe",
+        "meaning": "기린",
+        "level": 1
+      },
+      {
+        "word": "wing",
+        "meaning": "날개",
+        "level": 1
+      },
+      {
+        "word": "tail",
+        "meaning": "꼬리",
+        "level": 1
+      },
+      {
+        "word": "nest",
+        "meaning": "둥지",
+        "level": 1
+      },
+      {
+        "word": "pet",
+        "meaning": "반려동물",
+        "level": 1
+      },
+      {
+        "word": "alive",
+        "meaning": "살아있는",
+        "level": 1
+      },
+      {
+        "word": "dead",
+        "meaning": "죽은",
+        "level": 1
+      },
+      {
+        "word": "grow",
+        "meaning": "자라다",
+        "level": 1
+      },
+      {
+        "word": "feed",
+        "meaning": "먹이다",
+        "level": 1
+      },
+      {
+        "word": "insect",
+        "meaning": "곤충",
+        "level": 1
+      },
+      {
+        "word": "cattle",
+        "meaning": "소",
+        "level": 1
+      },
+      {
+        "word": "wild animal",
+        "meaning": "야생동물",
+        "level": 1
+      },
+      {
+        "word": "species",
+        "meaning": "(생물의) 종",
+        "level": 1
+      },
+      {
+        "word": "birth",
+        "meaning": "탄생",
+        "level": 1
+      },
+      {
+        "word": "breathe",
+        "meaning": "숨쉬다",
+        "level": 1
+      }
+    ]
+  },
+  "19. 환경": {
+    "category_id": "19. 환경",
+    "category_name": "19. 환경",
+    "words": [
+      {
+        "word": "wild",
+        "meaning": "야생의",
+        "level": 1
+      },
+      {
+        "word": "hunt",
+        "meaning": "사냥하다",
+        "level": 1
+      },
+      {
+        "word": "prey",
+        "meaning": "먹이다",
+        "level": 1
+      },
+      {
+        "word": "danger",
+        "meaning": "위험한",
+        "level": 1
+      },
+      {
+        "word": "waste",
+        "meaning": "쓰레기, 낭비하다",
+        "level": 1
+      },
+      {
+        "word": "trash",
+        "meaning": "쓰레기, 낭비하다",
+        "level": 1
+      },
+      {
+        "word": "fuel",
+        "meaning": "연료",
+        "level": 1
+      },
+      {
+        "word": "protect",
+        "meaning": "보호하다",
+        "level": 1
+      },
+      {
+        "word": "recycle",
+        "meaning": "재활용하다",
+        "level": 1
+      },
+      {
+        "word": "reuse",
+        "meaning": "재사용하다",
+        "level": 1
+      },
+      {
+        "word": "harmful",
+        "meaning": "해로운",
+        "level": 1
+      },
+      {
+        "word": "poison",
+        "meaning": "독",
+        "level": 1
+      },
+      {
+        "word": "save",
+        "meaning": "지키다, 절약하다",
+        "level": 1
+      },
+      {
+        "word": "energy",
+        "meaning": "에너지",
+        "level": 1
+      },
+      {
+        "word": "warn",
+        "meaning": "경고하다",
+        "level": 1
+      },
+      {
+        "word": "pollution",
+        "meaning": "오염",
+        "level": 1
+      },
+      {
+        "word": "survive",
+        "meaning": "살아남다",
+        "level": 1
+      },
+      {
+        "word": "extinct",
+        "meaning": "멸종된",
+        "level": 1
+      },
+      {
+        "word": "resource",
+        "meaning": "자원",
+        "level": 1
+      },
+      {
+        "word": "global warming",
+        "meaning": "지구 온난화",
+        "level": 1
+      }
+    ]
+  },
+  "20. 우주": {
+    "category_id": "20. 우주",
+    "category_name": "20. 우주",
+    "words": [
+      {
+        "word": "world",
+        "meaning": "세계",
+        "level": 1
+      },
+      {
+        "word": "huge",
+        "meaning": "거대한",
+        "level": 1
+      },
+      {
+        "word": "universe",
+        "meaning": "우주",
+        "level": 1
+      },
+      {
+        "word": "earth",
+        "meaning": "지구 온난화",
+        "level": 1
+      },
+      {
+        "word": "moon",
+        "meaning": "달콤한",
+        "level": 1
+      },
+      {
+        "word": "sun",
+        "meaning": "태양",
+        "level": 1
+      },
+      {
+        "word": "star",
+        "meaning": "별",
+        "level": 1
+      },
+      {
+        "word": "shooting star",
+        "meaning": "별똥별",
+        "level": 1
+      },
+      {
+        "word": "half moon",
+        "meaning": "반달",
+        "level": 1
+      },
+      {
+        "word": "full moon",
+        "meaning": "보름달",
+        "level": 1
+      },
+      {
+        "word": "rocket",
+        "meaning": "로켓",
+        "level": 1
+      },
+      {
+        "word": "spaceship",
+        "meaning": "우주선",
+        "level": 1
+      },
+      {
+        "word": "space station",
+        "meaning": "우주 정거장",
+        "level": 1
+      },
+      {
+        "word": "telescope",
+        "meaning": "망원경",
+        "level": 1
+      },
+      {
+        "word": "planet",
+        "meaning": "행성",
+        "level": 1
+      },
+      {
+        "word": "solar system",
+        "meaning": "태양계",
+        "level": 1
+      },
+      {
+        "word": "Mercury",
+        "meaning": "수성",
+        "level": 1
+      },
+      {
+        "word": "Venus",
+        "meaning": "금성",
+        "level": 1
+      },
+      {
+        "word": "Mars",
+        "meaning": "화성",
+        "level": 1
+      },
+      {
+        "word": "Jupiter",
+        "meaning": "목성",
+        "level": 1
+      }
+    ]
+  },
+  "21. 경제": {
+    "category_id": "21. 경제",
+    "category_name": "21. 경제",
+    "words": [
+      {
+        "word": "poor",
+        "meaning": "가난한",
+        "level": 1
+      },
+      {
+        "word": "rich",
+        "meaning": "부유한",
+        "level": 1
+      },
+      {
+        "word": "work",
+        "meaning": "일하다",
+        "level": 1
+      },
+      {
+        "word": "office",
+        "meaning": "사무실",
+        "level": 1
+      },
+      {
+        "word": "earn",
+        "meaning": "벌다",
+        "level": 1
+      },
+      {
+        "word": "job",
+        "meaning": "직업",
+        "level": 1
+      },
+      {
+        "word": "business",
+        "meaning": "사업",
+        "level": 1
+      },
+      {
+        "word": "skill",
+        "meaning": "기술자",
+        "level": 1
+      },
+      {
+        "word": "succeed",
+        "meaning": "성공하다",
+        "level": 1
+      },
+      {
+        "word": "income",
+        "meaning": "수입",
+        "level": 1
+      },
+      {
+        "word": "company",
+        "meaning": "회사",
+        "level": 1
+      },
+      {
+        "word": "quit",
+        "meaning": "그만두다",
+        "level": 1
+      },
+      {
+        "word": "develop",
+        "meaning": "개발하다",
+        "level": 1
+      },
+      {
+        "word": "effort",
+        "meaning": "노력",
+        "level": 1
+      },
+      {
+        "word": "crisis",
+        "meaning": "위기",
+        "level": 1
+      },
+      {
+        "word": "shock",
+        "meaning": "충격",
+        "level": 1
+      },
+      {
+        "word": "cycle",
+        "meaning": "순환",
+        "level": 1
+      },
+      {
+        "word": "choice",
+        "meaning": "선택",
+        "level": 1
+      },
+      {
+        "word": "trade",
+        "meaning": "거래",
+        "level": 1
+      },
+      {
+        "word": "participate",
+        "meaning": "참여하다",
+        "level": 1
+      }
+    ]
+  },
+  "22. 과학": {
+    "category_id": "22. 과학",
+    "category_name": "22. 과학",
+    "words": [
+      {
+        "word": "expert",
+        "meaning": "전문가",
+        "level": 1
+      },
+      {
+        "word": "solve",
+        "meaning": "풀다",
+        "level": 1
+      },
+      {
+        "word": "heat",
+        "meaning": "열",
+        "level": 1
+      },
+      {
+        "word": "weight",
+        "meaning": "무게",
+        "level": 1
+      },
+      {
+        "word": "watch",
+        "meaning": "보다",
+        "level": 1
+      },
+      {
+        "word": "test",
+        "meaning": "시험",
+        "level": 1
+      },
+      {
+        "word": "true",
+        "meaning": "사실인",
+        "level": 1
+      },
+      {
+        "word": "fix",
+        "meaning": "고치다",
+        "level": 1
+      },
+      {
+        "word": "create",
+        "meaning": "창조하다",
+        "level": 1
+      },
+      {
+        "word": "exact",
+        "meaning": "정확한",
+        "level": 1
+      },
+      {
+        "word": "result",
+        "meaning": "결과",
+        "level": 1
+      },
+      {
+        "word": "clue",
+        "meaning": "단서",
+        "level": 1
+      },
+      {
+        "word": "useful",
+        "meaning": "유용한",
+        "level": 1
+      },
+      {
+        "word": "invent",
+        "meaning": "발명하다",
+        "level": 1
+      },
+      {
+        "word": "reseach",
+        "meaning": "연구",
+        "level": 1
+      },
+      {
+        "word": "discover",
+        "meaning": "발견하다",
+        "level": 1
+      },
+      {
+        "word": "problem",
+        "meaning": "문제",
+        "level": 1
+      },
+      {
+        "word": "prove",
+        "meaning": "증명하다",
+        "level": 1
+      },
+      {
+        "word": "technology",
+        "meaning": "기술자",
+        "level": 1
+      },
+      {
+        "word": "theory",
+        "meaning": "이론",
+        "level": 1
+      }
+    ]
+  },
+  "23. 사회": {
+    "category_id": "23. 사회",
+    "category_name": "23. 사회",
+    "words": [
+      {
+        "word": "past",
+        "meaning": "과거",
+        "level": 1
+      },
+      {
+        "word": "duty",
+        "meaning": "의무",
+        "level": 1
+      },
+      {
+        "word": "promise",
+        "meaning": "약속하다",
+        "level": 1
+      },
+      {
+        "word": "relationship",
+        "meaning": "관계",
+        "level": 1
+      },
+      {
+        "word": "act",
+        "meaning": "행동하다",
+        "level": 1
+      },
+      {
+        "word": "speech",
+        "meaning": "연설",
+        "level": 1
+      },
+      {
+        "word": "join",
+        "meaning": "가입하다",
+        "level": 1
+      },
+      {
+        "word": "law",
+        "meaning": "법",
+        "level": 1
+      },
+      {
+        "word": "rule",
+        "meaning": "규칙",
+        "level": 1
+      },
+      {
+        "word": "elect",
+        "meaning": "선출하다",
+        "level": 1
+      },
+      {
+        "word": "culture",
+        "meaning": "문화",
+        "level": 1
+      },
+      {
+        "word": "traditional",
+        "meaning": "전통적인",
+        "level": 1
+      },
+      {
+        "word": "god",
+        "meaning": "신",
+        "level": 1
+      },
+      {
+        "word": "hero",
+        "meaning": "영웅",
+        "level": 1
+      },
+      {
+        "word": "president",
+        "meaning": "대통령",
+        "level": 1
+      },
+      {
+        "word": "public",
+        "meaning": "공공의",
+        "level": 1
+      },
+      {
+        "word": "country",
+        "meaning": "나라",
+        "level": 1
+      },
+      {
+        "word": "foreign",
+        "meaning": "외국의",
+        "level": 1
+      },
+      {
+        "word": "social",
+        "meaning": "사회의",
+        "level": 1
+      },
+      {
+        "word": "religion",
+        "meaning": "종교",
+        "level": 1
+      }
+    ]
+  },
+  "24. 인터넷과 미디어": {
+    "category_id": "24. 인터넷과 미디어",
+    "category_name": "24. 인터넷과 미디어",
+    "words": [
+      {
+        "word": "computer",
+        "meaning": "컴퓨터",
+        "level": 1
+      },
+      {
+        "word": "laptop",
+        "meaning": "노트북",
+        "level": 1
+      },
+      {
+        "word": "call",
+        "meaning": "전화하다",
+        "level": 1
+      },
+      {
+        "word": "cell phone",
+        "meaning": "휴대전화",
+        "level": 1
+      },
+      {
+        "word": "send",
+        "meaning": "보내다",
+        "level": 1
+      },
+      {
+        "word": "email",
+        "meaning": "이메일",
+        "level": 1
+      },
+      {
+        "word": "network",
+        "meaning": "네트워크",
+        "level": 1
+      },
+      {
+        "word": "print",
+        "meaning": "인쇄하다",
+        "level": 1
+      },
+      {
+        "word": "fan",
+        "meaning": "선풍기",
+        "level": 1
+      },
+      {
+        "word": "title",
+        "meaning": "제목",
+        "level": 1
+      },
+      {
+        "word": "stage",
+        "meaning": "무대",
+        "level": 1
+      },
+      {
+        "word": "program",
+        "meaning": "프로그램",
+        "level": 1
+      },
+      {
+        "word": "popular",
+        "meaning": "인기있는",
+        "level": 1
+      },
+      {
+        "word": "online",
+        "meaning": "온라인의",
+        "level": 1
+      },
+      {
+        "word": "real",
+        "meaning": "진짜의",
+        "level": 1
+      },
+      {
+        "word": "famous",
+        "meaning": "유명한",
+        "level": 1
+      },
+      {
+        "word": "information",
+        "meaning": "정보",
+        "level": 1
+      },
+      {
+        "word": "international",
+        "meaning": "국제적인",
+        "level": 1
+      },
+      {
+        "word": "communication",
+        "meaning": "의사소통",
+        "level": 1
+      },
+      {
+        "word": "connect",
+        "meaning": "접속하다",
+        "level": 1
+      }
+    ]
+  },
+  "25. 전쟁과 범죄": {
+    "category_id": "25. 전쟁과 범죄",
+    "category_name": "25. 전쟁과 범죄",
+    "words": [
+      {
+        "word": "warn",
+        "meaning": "전쟁",
+        "level": 1
+      },
+      {
+        "word": "peace",
+        "meaning": "평화",
+        "level": 1
+      },
+      {
+        "word": "power",
+        "meaning": "힘",
+        "level": 1
+      },
+      {
+        "word": "bomb",
+        "meaning": "폭탄",
+        "level": 1
+      },
+      {
+        "word": "victory",
+        "meaning": "승리",
+        "level": 1
+      },
+      {
+        "word": "soldier",
+        "meaning": "군인",
+        "level": 1
+      },
+      {
+        "word": "fear",
+        "meaning": "공포",
+        "level": 1
+      },
+      {
+        "word": "steal",
+        "meaning": "훔치다",
+        "level": 1
+      },
+      {
+        "word": "obey",
+        "meaning": "복종하다",
+        "level": 1
+      },
+      {
+        "word": "jail",
+        "meaning": "감옥",
+        "level": 1
+      },
+      {
+        "word": "thief",
+        "meaning": "도둑",
+        "level": 1
+      },
+      {
+        "word": "punish",
+        "meaning": "처벌하다",
+        "level": 1
+      },
+      {
+        "word": "fight",
+        "meaning": "싸우다",
+        "level": 1
+      },
+      {
+        "word": "kill",
+        "meaning": "죽이다",
+        "level": 1
+      },
+      {
+        "word": "prevent",
+        "meaning": "막다",
+        "level": 1
+      },
+      {
+        "word": "attack",
+        "meaning": "공격",
+        "level": 1
+      },
+      {
+        "word": "crime",
+        "meaning": "범죄",
+        "level": 1
+      },
+      {
+        "word": "threat",
+        "meaning": "위험한",
+        "level": 1
+      },
+      {
+        "word": "escape",
+        "meaning": "탈출하다",
+        "level": 1
+      },
+      {
+        "word": "destroy",
+        "meaning": "파괴하다",
+        "level": 1
+      }
+    ]
+  },
+  "26. 더 배울단어 1": {
+    "category_id": "26. 더 배울단어 1",
+    "category_name": "26. 더 배울단어 1",
+    "words": [
+      {
+        "word": "east",
+        "meaning": "동쪽",
+        "level": 1
+      },
+      {
+        "word": "west",
+        "meaning": "서쪽",
+        "level": 1
+      },
+      {
+        "word": "North Pole",
+        "meaning": "북쪽",
+        "level": 1
+      },
+      {
+        "word": "South Pole",
+        "meaning": "남쪽",
+        "level": 1
+      },
+      {
+        "word": "root",
+        "meaning": "뿌리",
+        "level": 1
+      },
+      {
+        "word": "stone",
+        "meaning": "돌",
+        "level": 1
+      },
+      {
+        "word": "focus",
+        "meaning": "초점",
+        "level": 1
+      },
+      {
+        "word": "fill",
+        "meaning": "채우다",
+        "level": 1
+      },
+      {
+        "word": "prefer",
+        "meaning": "선호하다",
+        "level": 1
+      },
+      {
+        "word": "correct",
+        "meaning": "옳은",
+        "level": 1
+      },
+      {
+        "word": "error",
+        "meaning": "오류",
+        "level": 1
+      },
+      {
+        "word": "advise",
+        "meaning": "충고하다",
+        "level": 1
+      },
+      {
+        "word": "compare",
+        "meaning": "비교하다",
+        "level": 1
+      },
+      {
+        "word": "continue",
+        "meaning": "계속하다",
+        "level": 1
+      },
+      {
+        "word": "drop",
+        "meaning": "떨어지다",
+        "level": 1
+      },
+      {
+        "word": "middle school",
+        "meaning": "중앙",
+        "level": 1
+      },
+      {
+        "word": "address",
+        "meaning": "주소",
+        "level": 1
+      },
+      {
+        "word": "forever",
+        "meaning": "영원히",
+        "level": 1
+      },
+      {
+        "word": "happen",
+        "meaning": "일어나다",
+        "level": 1
+      },
+      {
+        "word": "purpose",
+        "meaning": "목적",
+        "level": 1
+      }
+    ]
+  },
+  "27. 더 배울단어 2": {
+    "category_id": "27. 더 배울단어 2",
+    "category_name": "27. 더 배울단어 2",
+    "words": [
+      {
+        "word": "diary",
+        "meaning": "일기",
+        "level": 1
+      },
+      {
+        "word": "lesson",
+        "meaning": "수업",
+        "level": 1
+      },
+      {
+        "word": "habit",
+        "meaning": "습관",
+        "level": 1
+      },
+      {
+        "word": "expect",
+        "meaning": "예상하다",
+        "level": 1
+      },
+      {
+        "word": "finish",
+        "meaning": "끝내다",
+        "level": 1
+      },
+      {
+        "word": "cover",
+        "meaning": "덮개",
+        "level": 1
+      },
+      {
+        "word": "crazy",
+        "meaning": "미친",
+        "level": 1
+      },
+      {
+        "word": "breakfast",
+        "meaning": "부수다",
+        "level": 1
+      },
+      {
+        "word": "bring",
+        "meaning": "가져오다",
+        "level": 1
+      },
+      {
+        "word": "gold",
+        "meaning": "금",
+        "level": 1
+      },
+      {
+        "word": "heavy",
+        "meaning": "무거운",
+        "level": 1
+      },
+      {
+        "word": "ground",
+        "meaning": "땅",
+        "level": 1
+      },
+      {
+        "word": "envy",
+        "meaning": "부러워하다",
+        "level": 1
+      },
+      {
+        "word": "building",
+        "meaning": "짓다",
+        "level": 1
+      },
+      {
+        "word": "become",
+        "meaning": "~이 되다",
+        "level": 1
+      },
+      {
+        "word": "machine",
+        "meaning": "기계",
+        "level": 1
+      },
+      {
+        "word": "guide",
+        "meaning": "안내",
+        "level": 1
+      },
+      {
+        "word": "forget",
+        "meaning": "잊다",
+        "level": 1
+      },
+      {
+        "word": "important",
+        "meaning": "중요한",
+        "level": 1
+      },
+      {
+        "word": "dictionary",
+        "meaning": "사전",
+        "level": 1
+      }
+    ]
+  },
+  "28. 더 배울단어 3": {
+    "category_id": "28. 더 배울단어 3",
+    "category_name": "28. 더 배울단어 3",
+    "words": [
+      {
+        "word": "hold",
+        "meaning": "잡다",
+        "level": 1
+      },
+      {
+        "word": "carry",
+        "meaning": "가지고 다니다",
+        "level": 1
+      },
+      {
+        "word": "chance",
+        "meaning": "기회",
+        "level": 1
+      },
+      {
+        "word": "early",
+        "meaning": "일찍",
+        "level": 1
+      },
+      {
+        "word": "factory",
+        "meaning": "공장",
+        "level": 1
+      },
+      {
+        "word": "always",
+        "meaning": "항상",
+        "level": 1
+      },
+      {
+        "word": "factory",
+        "meaning": "사실인",
+        "level": 1
+      },
+      {
+        "word": "human",
+        "meaning": "인간",
+        "level": 1
+      },
+      {
+        "word": "copy",
+        "meaning": "복사",
+        "level": 1
+      },
+      {
+        "word": "find",
+        "meaning": "찾다",
+        "level": 1
+      },
+      {
+        "word": "divide",
+        "meaning": "나누다",
+        "level": 1
+      },
+      {
+        "word": "lend",
+        "meaning": "빌려주다",
+        "level": 1
+      },
+      {
+        "word": "return",
+        "meaning": "돌려주다",
+        "level": 1
+      },
+      {
+        "word": "part",
+        "meaning": "부분",
+        "level": 1
+      },
+      {
+        "word": "avoid",
+        "meaning": "피하다",
+        "level": 1
+      },
+      {
+        "word": "exist",
+        "meaning": "존재하다",
+        "level": 1
+      },
+      {
+        "word": "get",
+        "meaning": "받다",
+        "level": 1
+      },
+      {
+        "word": "scream",
+        "meaning": "비명을 지르다",
+        "level": 1
+      },
+      {
+        "word": "almost",
+        "meaning": "거의",
+        "level": 1
+      },
+      {
+        "word": "example",
+        "meaning": "예시",
+        "level": 1
+      }
+    ]
+  },
+  "29. 더 배울단어 4": {
+    "category_id": "29. 더 배울단어 4",
+    "category_name": "29. 더 배울단어 4",
+    "words": [
+      {
+        "word": "marry",
+        "meaning": "결혼하다",
+        "level": 1
+      },
+      {
+        "word": "borrow",
+        "meaning": "빌리다",
+        "level": 1
+      },
+      {
+        "word": "hurry",
+        "meaning": "서두르다",
+        "level": 1
+      },
+      {
+        "word": "mind",
+        "meaning": "마음",
+        "level": 1
+      },
+      {
+        "word": "guess",
+        "meaning": "추측하다",
+        "level": 1
+      },
+      {
+        "word": "double",
+        "meaning": "두 배의",
+        "level": 1
+      },
+      {
+        "word": "quiet",
+        "meaning": "조용한",
+        "level": 1
+      },
+      {
+        "word": "put on",
+        "meaning": "입다, 쓰다, 신다",
+        "level": 1
+      },
+      {
+        "word": "take off",
+        "meaning": "벗다",
+        "level": 1
+      },
+      {
+        "word": "time",
+        "meaning": "시간",
+        "level": 1
+      },
+      {
+        "word": "yesterday",
+        "meaning": "어제",
+        "level": 1
+      },
+      {
+        "word": "tomorrow",
+        "meaning": "내일",
+        "level": 1
+      },
+      {
+        "word": "calendar",
+        "meaning": "달력",
+        "level": 1
+      },
+      {
+        "word": "similar",
+        "meaning": "유사한",
+        "level": 1
+      },
+      {
+        "word": "prepare",
+        "meaning": "준비하다",
+        "level": 1
+      },
+      {
+        "word": "possible",
+        "meaning": "가능한",
+        "level": 1
+      },
+      {
+        "word": "reason",
+        "meaning": "이유",
+        "level": 1
+      },
+      {
+        "word": "recommend",
+        "meaning": "추천하다",
+        "level": 1
+      },
+      {
+        "word": "speak",
+        "meaning": "말하다",
+        "level": 1
+      },
+      {
+        "word": "language",
+        "meaning": "언어",
+        "level": 1
+      }
+    ]
+  },
+  "30. 더 배울단어 5": {
+    "category_id": "30. 더 배울단어 5",
+    "category_name": "30. 더 배울단어 5",
+    "words": [
+      {
+        "word": "ready",
+        "meaning": "준비된",
+        "level": 1
+      },
+      {
+        "word": "gesture",
+        "meaning": "몸짓",
+        "level": 1
+      },
+      {
+        "word": "heaven",
+        "meaning": "천국",
+        "level": 1
+      },
+      {
+        "word": "pocket",
+        "meaning": "주머니",
+        "level": 1
+      },
+      {
+        "word": "voice",
+        "meaning": "목소리",
+        "level": 1
+      },
+      {
+        "word": "gate",
+        "meaning": "문",
+        "level": 1
+      },
+      {
+        "word": "simple",
+        "meaning": "간단한",
+        "level": 1
+      },
+      {
+        "word": "remember",
+        "meaning": "기억하다",
+        "level": 1
+      },
+      {
+        "word": "metal",
+        "meaning": "금속",
+        "level": 1
+      },
+      {
+        "word": "careful",
+        "meaning": "조심하는",
+        "level": 1
+      },
+      {
+        "word": "gain",
+        "meaning": "얻다",
+        "level": 1
+      },
+      {
+        "word": "exit",
+        "meaning": "출구",
+        "level": 1
+      },
+      {
+        "word": "repeat",
+        "meaning": "반복하다",
+        "level": 1
+      },
+      {
+        "word": "control",
+        "meaning": "통제하다",
+        "level": 1
+      },
+      {
+        "word": "thing",
+        "meaning": "것",
+        "level": 1
+      },
+      {
+        "word": "introduce",
+        "meaning": "소개하다",
+        "level": 1
+      },
+      {
+        "word": "same",
+        "meaning": "같은",
+        "level": 1
+      },
+      {
+        "word": "different",
+        "meaning": "다른",
+        "level": 1
+      },
+      {
+        "word": "courage",
+        "meaning": "용기",
+        "level": 1
+      },
+      {
+        "word": "complete",
+        "meaning": "완료",
+        "level": 1
+      }
+    ]
+  }
+}
