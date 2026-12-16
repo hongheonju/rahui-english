@@ -7,7 +7,7 @@ import { playChime } from './lib/sound'
 import type { Category, QuizMode, Word } from './lib/quiz'
 
 // 엑셀 → JSON 변환으로 생성된 words.json
-import wordsJson from './data/words.json'
+import wordsJson from '../data/words.json'
 
 type View = 'home' | 'quiz' | 'result'
 type ResultData = { correct: number; total: number; seconds: number }
