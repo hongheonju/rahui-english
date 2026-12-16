@@ -1,25 +1,15 @@
-import { useMemo, useState } from 'react'
+import { useState } from 'react'
 import Home from './components/Home'
 import Quiz from './components/Quiz'
 import Result from './components/Result'
-import SharedQuizHome from './components/SharedQuizHome'
 import { playChime } from './lib/sound'
 import type { Category, QuizMode, Word } from './lib/quiz'
 
 // 엑셀 → JSON 변환으로 생성된 words.json
+// (App.tsx는 src 폴더 안에 있으므로, ../data/words.json 경로가 맞습니다)
 import wordsJson from '../data/words.json'
 
-type View = 'home' | 'quiz' | 'result'
-type ResultData = { correct: number; total: number; seconds: number }
-type SharedSettings = {
-  sharedMode: boolean
-  categoryId: number | null
-  quizMode: QuizMode
-  caseSensitive: boolean
-  token: string | null
-}
-
-// words.json 타입
+// words.json 타입 정의
 type JsonWord = {
   word: string
   meaning: string
@@ -34,43 +24,10 @@ type JsonCategory = {
 
 type WordsJson = Record<string, JsonCategory>
 
-// URL 파라미터로부터 공유 모드/설정 읽기
-const sharedLinkSettings = (): SharedSettings => {
-  const query = new URLSearchParams(window.location.search)
-  const shareValue = query.get('share')
+type View = 'home' | 'quiz' | 'result'
+type ResultData = { correct: number; total: number; seconds: number }
 
-  const legacyShared = shareValue === '1' || shareValue === 'true'
-  const routeIsQuiz =
-    window.location.pathname.replace(/\/+$/, '').endsWith('/quiz') ||
-    window.location.hash === '#quiz'
-
-  const sharedMode =
-    routeIsQuiz ||
-    legacyShared ||
-    Boolean(shareValue && !legacyShared) ||
-    query.get('view') === 'quiz' ||
-    query.get('mode') === 'quiz'
-
-  const categoryValue = query.get('categoryId') || query.get('category')
-  const categoryId =
-    categoryValue && /^\d+$/.test(categoryValue) ? Number(categoryValue) : null
-
-  const modeValue = query.get('quizMode') || query.get('type')
-  const quizMode: QuizMode = modeValue === 'choice' ? 'choice' : 'puzzle'
-
-  const caseValue = query.get('caseSensitive') || query.get('case')
-
-  return {
-    sharedMode,
-    categoryId,
-    quizMode,
-    caseSensitive:
-      caseValue === '0' || caseValue === 'false' ? false : true,
-    token: shareValue && !legacyShared ? shareValue : null,
-  }
-}
-
-// words.json → Category[]
+// words.json → Category[] 로 변환
 function buildCategoriesFromJson(jsonData: WordsJson): Category[] {
   const categories: Category[] = []
   let idCounter = 1
@@ -88,18 +45,25 @@ function buildCategoriesFromJson(jsonData: WordsJson): Category[] {
 }
 
 export default function App() {
-  const initialShared = useMemo(sharedLinkSettings, [])
-  const [sharedSettings] = useState(initialShared)
-
+  // 전체 카테고리 목록
   const [categories] = useState<Category[]>(() =>
     buildCategoriesFromJson(wordsJson as WordsJson)
   )
 
+  // 학생 화면에서는 카테고리를 너무 길게 나열하지 않도록,
+  // 앞에서부터 일정 개수만 보여주도록 제한합니다.
+  const SHORT_COUNT = 6 // 처음 화면에 보여줄 카테고리 개수
+  const visibleCategories = categories.slice(0, SHORT_COUNT)
+
+  // 선택된 카테고리 ID
   const [selectedId, setSelectedId] = useState<number | null>(
     categories[0]?.id ?? null
   )
 
+  // 현재 화면 상태: 홈 / 퀴즈 / 결과
   const [view, setView] = useState<View>('home')
+
+  // 현재 진행 중인 퀴즈 세션
   const [session, setSession] = useState<{
     words: Word[]
     category: Category
@@ -107,16 +71,20 @@ export default function App() {
     mode: QuizMode
   } | null>(null)
 
+  // 결과 정보
   const [result, setResult] = useState<ResultData>({
     correct: 0,
     total: 0,
     seconds: 0,
   })
 
+  // 정렬 방식 (Home 컴포넌트가 사용하는 값이므로 최소한으로 유지)
   const [sort, setSort] = useState<'number' | 'alphabet' | 'korean'>(
     'alphabet'
   )
 
+  // 로딩/에러는 현재 사용하지 않지만,
+  // 구조를 단순하게 유지하기 위해 기본값만 둡니다.
   const loading = false
   const error = ''
 
@@ -138,6 +106,7 @@ export default function App() {
     setView('result')
   }
 
+  // 로딩 화면 (현재는 거의 나오지 않지만, 학생에게 보이는 문구만 단순하게 유지)
   if (loading) {
     return (
       <main className="screen loading-screen">
@@ -146,6 +115,7 @@ export default function App() {
     )
   }
 
+  // 에러 화면 (혹시 모를 오류 대비)
   if (error) {
     return (
       <main className="screen loading-screen">
@@ -160,37 +130,31 @@ export default function App() {
     )
   }
 
+  // 퀴즈 진행 화면
   if (view === 'quiz' && session) {
     return <Quiz {...session} onFinish={finishQuiz} />
   }
 
+  // 결과 화면
   if (view === 'result') {
     return (
       <Result
         {...result}
         onHome={() => setView('home')}
         onRestart={() => session && setView('quiz')}
-        sharedMode={sharedSettings.sharedMode}
+        // sharedMode는 더 이상 사용하지 않으므로 기본값(false)로 처리하거나
+        // Result 컴포넌트에서 선택 인자로 다루도록 구현되어 있어야 합니다.
+        // 만약 필수라면 sharedMode={false} 를 넘겨 주세요.
       />
     )
   }
 
-  if (sharedSettings.sharedMode) {
-    return (
-      <SharedQuizHome
-        categories={categories}
-        selectedId={selectedId}
-        initialQuizMode={sharedSettings.quizMode}
-        initialCaseSensitive={sharedSettings.caseSensitive}
-        onSelect={(id) => setSelectedId(id || null)}
-        onStart={startQuiz}
-      />
-    )
-  }
-
+  // 기본: 홈 화면
   return (
     <Home
-      categories={categories}
+      // 카테고리를 전부 넘기지 않고, 앞에서 몇 개만 넘겨서
+      // 학생 화면에서 목록이 너무 길게 보이지 않도록 합니다.
+      categories={visibleCategories}
       selectedId={selectedId}
       sort={sort}
       onSelect={(id) => setSelectedId(id || null)}
@@ -198,7 +162,7 @@ export default function App() {
         setSort(nextSort)
       }}
       onChanged={() => {
-        // 지금은 로컬 JSON이므로 비워 둬도 됩니다.
+        // 지금은 로컬 JSON을 사용하므로, 저장 관련 동작은 비워 둡니다.
       }}
       onStart={startQuiz}
     />
