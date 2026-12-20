@@ -183,6 +183,7 @@ let rz;window.addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>
 function fill(id,arr,ans){
   const g=$(id);g.innerHTML="";
   let selectedAnswers = [];
+  
   arr.forEach(w=>{const b=document.createElement("button");b.className="cell";const sp=document.createElement("span");sp.textContent=w;if(!/\s/.test(w))sp.style.whiteSpace="nowrap";b.append(sp);
     b.onclick=()=>{
       if(!running||locked)return;
@@ -196,8 +197,8 @@ function fill(id,arr,ans){
 
       if(selectedAnswers.includes(ans) && selectedAnswers.length === 2){
         locked=true;
-        solved++;
-        updHud();
+        solved++; 
+        updHud(); 
         sfx.right();
         document.querySelectorAll(".cell").forEach(c=>{
           if(c.textContent===ans)c.classList.add("right")
