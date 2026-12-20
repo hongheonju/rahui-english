@@ -1,5 +1,435 @@
 <!DOCTYPE html>
 <html lang="ko">
-  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>영어 퀴즈 놀이터</title></head>
-  <body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>같은 단어를 찾아라</title>
+<style>
+:root{--pink:#7f9a8b;--paper:#a9bdb0;--ink:#111;--navy:#0d2a6b;--gold:#ffcc00;--note:#eeeeee;--line:#222;--ok:#2e9e5b;--bad:#d64545}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--pink);font-family:"Batang","Noto Serif KR","Nanum Myeongjo",serif;color:var(--ink)}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.frame{height:100vh;height:100dvh;padding:clamp(6px,1.5vh,16px) 0;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.panel{position:relative;background:var(--paper);border-radius:0;padding:clamp(56px,9vh,92px) clamp(6px,1vw,12px) clamp(8px,1.5vh,16px);flex:1;min-height:0;overflow:auto}
+#gameView{display:flex;flex-direction:column;overflow:hidden}
+#gameView.hide{display:none}
+.score{margin:0 clamp(6px,1vw,12px)}
+.tag{position:absolute;left:-14px;top:-14px;background:var(--note);padding:6px 28px;box-shadow:0 3px 6px rgba(0,0,0,.3);font:900 clamp(20px,min(4vw,5vh),44px) "Trebuchet MS","Arial Black",sans-serif;color:var(--navy);text-shadow:2px 2px 2px #9aa;font-style:italic}
+.tag::before{content:"";position:absolute;left:112px;top:-14px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a8a,#a00000);box-shadow:2px 3px 3px rgba(0,0,0,.4)}
+.badge{position:absolute;right:-8px;top:-18px;width:clamp(44px,min(9vw,11vh),128px);height:clamp(44px,min(9vw,11vh),128px);background:linear-gradient(135deg,#ffd91a,#ffc400);box-shadow:3px 4px 6px rgba(0,0,0,.35);display:grid;place-items:center;font:900 clamp(26px,min(6vw,8vh),90px) "Arial Black",sans-serif;color:#2b1650;-webkit-text-stroke:2px #7a4fb0}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3.5vw,48px);width:100%;flex:1;min-height:0}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(4,minmax(0,1fr));gap:clamp(8px,2vh,24px) clamp(10px,2.2vw,28px);height:100%;min-height:0}
+.tag{left:10px!important;top:-6px!important}.badge{right:10px!important;top:-6px!important}
+.cell{border:2px solid var(--line);border-radius:12px;box-shadow:0 3px 0 rgba(0,0,0,.25);background:#fff;min-height:0;min-width:0;font-size:20px;font-weight:700;padding:2px 4px;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:background .15s,transform .1s}
+.cell span{display:block;max-width:100%;line-height:1.1;text-align:center;word-break:keep-all;overflow-wrap:anywhere}
+.cell:hover{background:#fff4f4}
+.cell:active{transform:translateY(2px);box-shadow:none}
+.cell.right{background:#d8f5e2}.cell.wrong{animation:sh .35s;background:#fde0e0}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.grid.locked .cell{pointer-events:none}
+.score{background:#fff;border-radius:18px;padding:6px 10px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.team{border:2px solid var(--pink);border-radius:14px;padding:6px 10px;display:flex;align-items:center;gap:6px;background:#fff8f8}
+.team b{font-size:clamp(14px,2vw,20px)}
+.team input{width:60px;font:700 20px inherit;text-align:center;border:1px solid #999;border-radius:8px;padding:2px}
+.team button{width:30px;height:30px;border-radius:50%;border:0;background:var(--pink);font-size:20px;font-weight:700}
+.btn{border:0;border-radius:12px;background:var(--navy);color:#fff;font-size:18px;font-weight:700;padding:12px 22px}
+.btn.alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;place-items:center;z-index:9;padding:12px}
+.ov.on{display:grid}
+.card{background:#fff;border-radius:22px;padding:24px;max-width:560px;width:100%;text-align:center}
+.chest{font-size:clamp(90px,22vw,170px);background:none;border:0;line-height:1;animation:bob 1.2s infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.chest{animation:none}.cell.wrong{animation:none}}
+.setup{max-width:760px;margin:0 auto;display:grid;gap:14px;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+.setup h1{margin:0;font-size:clamp(24px,5vw,38px);color:var(--navy)}
+.setup textarea{width:100%;height:200px;font-size:18px;padding:10px;border:2px solid #999;border-radius:12px}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.msg{padding:10px 14px;border-radius:10px;background:#eef3ff;font-size:17px}.msg.err{background:#fde0e0;color:#8a1212}.msg.ok{background:#dff5e6;color:#155c33}
+.awards{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.hide{display:none!important}
+.sheet{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+#board{display:block}
+.hud{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:center;font:700 clamp(15px,2.4vh,22px) "Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+.hud b{font-size:1.25em;color:var(--navy)}.hud b.low{color:var(--bad)}
+.bar{height:8px;background:#dde3df;border-radius:6px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;width:100%;background:var(--ok)}
+</style>
+</head>
+<body>
+<div class="frame">
+
+<!-- 설정 화면 -->
+<div class="panel sheet" id="setupView">
+  <div class="tag">Words</div>
+  <div class="setup">
+    <h1>같은 단어를 찾아라 – 설정</h1>
+    <label for="words"><b>① 단어 목록</b> (한 줄에 단어 하나씩 붙여넣기. 같은 단어는 자동으로 한 번만 사용됩니다)</label>
+    <textarea id="words" placeholder="third&#10;second&#10;beautiful&#10;..."></textarea>
+    <div class="row" style="background:#fff;border-radius:12px;padding:10px">
+      <input id="listName" placeholder="목록 이름 (예: 5학년 1단원)" maxlength="30" style="font-size:17px;padding:8px;width:210px" aria-label="저장할 목록 이름">
+      <button class="btn alt" id="saveL" type="button">저장</button>
+      <select id="listSel" style="font-size:17px;padding:8px;min-width:170px" aria-label="저장된 목록"></select>
+      <button class="btn alt" id="loadL" type="button">불러오기</button>
+      <button class="btn alt" id="delL" type="button">삭제</button>
+      <span id="saveMsg" style="font-size:16px"></span>
+    </div>
+    <div class="msg" id="info">단어를 입력하면 만들 수 있는 문항 수를 알려 드려요.</div>
+    <div class="row">
+      <label><b>② 제한시간</b> <select id="limitSel" style="font-size:17px;padding:6px"><option value="5">5분</option><option value="10" selected>10분</option><option value="15">15분</option><option value="20">20분</option></select></label>
+      <label><input type="checkbox" id="sndOn" checked> 효과음 켜기</label>
+    </div>
+    <div class="row"><button class="btn" id="startBtn">게임 시작</button></div>
+  </div>
+</div>
+
+<!-- 게임 화면 -->
+<div class="panel hide" id="gameView">
+  <div class="tag">Words</div>
+  <div class="badge" id="qNum">1</div>
+  <div class="boards">
+    <div class="grid" id="left" aria-label="왼쪽 단어"></div>
+    <div class="grid" id="right" aria-label="오른쪽 단어"></div>
+  </div>
+</div>
+<div class="score hide" id="board"></div>
+
+</div>
+
+<!-- 결과 -->
+<div class="ov" id="endOv"><div class="card sheet">
+  <h2 id="endTitle"></h2>
+  <div style="font-size:clamp(34px,9vw,64px);font-weight:800;color:var(--navy)" id="endScore"></div>
+  <div id="final" style="font-size:20px;line-height:1.8"></div>
+  <div class="row" style="justify-content:center;margin-top:16px"><button class="btn" id="againBtn">다시 하기</button><button class="btn alt" id="backBtn">설정 화면으로</button></div>
+</div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const MIN=15, PER=8;
+let pool=[],order=[],qi=0,teams=[],sound=true,ac=null,pickPts=0;
+
+/* ---------- 효과음 (Web Audio) ---------- */
+function tone(f,t,d,type="sine",v=.2){if(!sound)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+ const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;o.connect(g);g.connect(ac.destination);
+ const s=ac.currentTime+t;g.gain.setValueAtTime(v,s);g.gain.exponentialRampToValueAtTime(.001,s+d);o.start(s);o.stop(s+d)}catch(e){}}
+const sfx={
+ start(){tone(523,0,.12);tone(659,.12,.18)},
+ right(){tone(659,0,.1,"triangle");tone(784,.1,.1,"triangle");tone(1047,.2,.25,"triangle")},
+ wrong(){tone(180,0,.25,"sawtooth",.12)},
+ open(){[523,659,784,1047,1319].forEach((f,i)=>tone(f,i*.09,.2,"triangle"))}
+};
+
+/* ---------- 단어 처리 ---------- */
+function parseWords(){
+  const seen=new Set(),out=[];
+  $("words").value.split(/\r?\n/).forEach(l=>{const w=l.trim();if(!w)return;const k=w.toLowerCase();if(!seen.has(k)){seen.add(k);out.push(w)}});
+  return out;
+}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function refreshInfo(){
+  const n=parseWords().length,el=$("info");
+  if(n===0){el.className="msg";el.textContent="단어를 입력하면 만들 수 있는 문항 수를 알려 드려요.";return}
+  if(n<MIN){el.className="msg err";el.textContent=`단어 ${n}개 → 아직 문제를 만들 수 없어요. 서로 다른 단어가 최소 ${MIN}개 필요해요 (${MIN-n}개 더 입력).`;return}
+  el.className="msg ok";el.textContent=`단어 ${n}개 → 총 ${n}문항을 만들 수 있어요. 문항마다 정답 단어가 모두 달라요.`;
+}
+$("words").addEventListener("input",refreshInfo);
+
+/* ---------- 게임 진행 ---------- */
+let solved=0,wrongN=0,limit=0,endAt=0,timer=null,running=false,locked=false;
+const fmt=t=>{t=Math.max(0,Math.ceil(t));return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")};
+sfx.end=()=>{[784,659,523,392].forEach((f,i)=>tone(f,i*.14,.25,"triangle"))};
+$("startBtn").onclick=startGame;
+function startGame(){
+  pool=parseWords();
+  if(pool.length<MIN){$("info").className="msg err";$("info").textContent=`단어가 부족해요. 서로 다른 단어를 ${MIN}개 이상 입력해 주세요. (현재 ${pool.length}개)`;$("words").focus();return}
+  sound=$("sndOn").checked;limit=+$("limitSel").value*60;
+  order=shuffle(pool);qi=0;solved=0;wrongN=0;running=true;locked=false;
+  $("endOv").classList.remove("on");
+  $("setupView").classList.add("hide");$("gameView").classList.remove("hide");$("board").classList.remove("hide");
+  $("board").innerHTML='<div class="hud"><span>⏱ 남은 시간 <b id="tLeft"></b></span><span>✔ 맞힌 문제 <b id="hSolved">0</b>개</span><span>점수 <b id="hScore">0</b>점</span><span>✖ 오답 <b id="hWrong">0</b>번</span></div><div class="bar"><i id="tBar"></i></div>';
+  endAt=Date.now()+limit*1000;clearInterval(timer);timer=setInterval(tick,250);tick();showQ();
+}
+function tick(){
+  if(!running)return;
+  const left=(endAt-Date.now())/1000;
+  $("tLeft").textContent=fmt(left);$("tLeft").classList.toggle("low",left<=30);
+  $("tBar").style.width=Math.max(0,left/limit*100)+"%";
+  if(left<=0)endGame("time");
+}
+function updHud(){$("hSolved").textContent=solved;$("hScore").textContent=solved;$("hWrong").textContent=wrongN}
+function showQ(){
+  const ans=order[qi];
+  const others=shuffle(pool.filter(w=>w!==ans));
+  const L=shuffle([ans,...others.slice(0,PER-1)]);
+  const R=shuffle([ans,...others.slice(PER-1,2*PER-2)]);
+  $("qNum").textContent=qi+1;
+  fill("left",L,ans);fill("right",R,ans);
+  fitAll();sfx.start();
+}
+/* 가장 긴 단어가 칸에 꽉 차는 크기로 모든 단어를 통일 */
+function fitAll(){
+  const cells=[...document.querySelectorAll(".cell")];let best=999;
+  cells.forEach(c=>{
+    const sp=c.firstChild,maxW=c.clientWidth*0.92,maxH=c.clientHeight*0.82;
+    let lo=8,hi=Math.min(c.clientHeight*0.8,200);
+    while(hi-lo>1){const m=(lo+hi)/2;c.style.fontSize=m+"px";
+      if(sp.scrollWidth<=maxW&&sp.offsetHeight<=maxH)lo=m;else hi=m}
+    best=Math.min(best,lo);
+  });
+  cells.forEach(c=>c.style.fontSize=best+"px");
+}
+let rz;window.addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(!$("gameView").classList.contains("hide"))fitAll()},100)});
+function fill(id,arr,ans){
+  const g=$(id);g.innerHTML="";
+  let selectedAnswers = [];
+  arr.forEach(w=>{const b=document.createElement("button");b.className="cell";const sp=document.createElement("span");sp.textContent=w;if(!/\s/.test(w))sp.style.whiteSpace="nowrap";b.append(sp);
+    b.onclick=()=>{
+      if(!running||locked)return;
+      if(selectedAnswers.includes(w)){
+        selectedAnswers = selectedAnswers.filter(answer => answer !== w); // 선택 해제
+        b.classList.remove("selected");
+      } else {
+        selectedAnswers.push(w); // 선택 추가
+        b.classList.add("selected");
+      }
+
+      if(selectedAnswers.includes(ans) && selectedAnswers.length === 2){
+        locked=true;
+        solved++;
+        updHud();
+        sfx.right();
+        document.querySelectorAll(".cell").forEach(c=>{
+          if(c.textContent===ans)c.classList.add("right")
+        });
+        setTimeout(()=>{locked=false;if(!running)return;qi++;if(qi>=order.length){endGame("done");return}showQ()},600);
+      } else if (selectedAnswers.length > 2) {
+        wrongN++;
+        updHud();
+        b.classList.remove("wrong");
+        void b.offsetWidth;
+        b.classList.add("wrong");
+        sfx.wrong();
+      }
+    };g.append(b)});
+}
+function endGame(why){
+  if(!running)return;
+  running=false;clearInterval(timer);
+  const used=Math.min(limit,limit-Math.max(0,(endAt-Date.now())/1000));
+  $("endTitle").textContent=why==="done"?"🎉 모든 문제를 풀었어요!":"⏰ 시간이 끝났어요!";
+  $("endScore").textContent=`${solved}문제 / ${solved}점`;
+  const avg=solved?` (한 문제에 평균 ${Math.round(used/solved)}초)`:"";
+  $("final").innerHTML=`제한시간 ${limit/60}분 중 <b>${fmt(used)}</b> 사용${avg}<br>오답 클릭 <b>${wrongN}</b>번`;
+  sfx.end();$("endOv").classList.add("on");
+}
+$("againBtn").onclick=startGame;
+$("backBtn").onclick=()=>{$("endOv").classList.remove("on");$("gameView").classList.add("hide");$("board").classList.add("hide");$("setupView").classList.remove("hide")};
+
+/* ---------- 단어 목록: 파일에 넣은 기본 목록 + 이 브라우저에 저장한 목록 ---------- */
+const PRESETS=[
+ {name:"영어 단어 목록",words:`invent
+reseach
+discover
+problem
+prove
+technology
+theory
+past
+duty
+promise
+relationship
+act
+speech
+join
+law
+rule
+elect
+culture
+traditional
+god
+hero
+president
+public
+country
+foreign
+social
+religion
+computer
+laptop
+call
+cell phone
+send
+email
+network
+print
+fan
+title
+stage
+program
+popular
+online
+real
+famous
+information
+international
+communication
+connect
+warn
+peace
+power
+bomb
+victory
+soldier
+fear
+steal
+obey
+jail
+thief
+punish
+fight
+kill
+prevent
+attack
+crime
+threat
+escape
+destroy
+east
+west
+North Pole
+South Pole
+root
+stone
+focus
+fill
+prefer
+correct
+error
+advise
+compare
+continue
+drop
+middle school
+address
+forever
+happen
+purpose
+diary
+lesson
+habit
+expect
+finish
+cover
+crazy
+breakfast
+bring
+gold
+heavy
+ground
+envy
+building
+become
+machine
+guide
+forget
+important
+dictionary
+hold
+carry
+chance
+early
+factory
+always
+factory
+human
+copy
+find
+divide
+lend
+return
+part
+avoid
+exist
+get
+scream
+almost
+example
+marry
+borrow
+hurry
+mind
+guess
+double
+quiet
+put on
+take off
+time
+yesterday
+tomorrow
+calendar
+similar
+prepare
+possible
+reason
+recommend
+speak
+language
+ready
+gesture
+heaven
+pocket
+voice
+gate
+simple
+remember
+metal
+careful
+gain
+exit
+repeat
+control
+thing
+introduce
+same
+different`}
+];
+const KEY="sameWordLists";
+const cnt=t=>t.split(/\r?\n/).filter(x=>x.trim()).length;
+function getLists(){try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return {}}}
+function putLists(o){try{localStorage.setItem(KEY,JSON.stringify(o));return true}catch(e){return false}}
+function smsg(t,bad){const m=$("saveMsg");m.textContent=t;m.style.color=bad?"#8a1212":"#155c33"}
+function drawLists(sel){
+  const o=getLists(),s=$("listSel");s.innerHTML="";
+  PRESETS.forEach((p,i)=>s.add(new Option(`[기본] ${p.name} (${cnt(p.words)}개)`,"p"+i)));
+  Object.keys(o).forEach(n=>s.add(new Option(`${n} (${cnt(o[n])}개)`,"u:"+n)));
+  if(!s.options.length){s.add(new Option("저장된 목록 없음",""));return}
+  if(sel&&[...s.options].some(x=>x.value===sel))s.value=sel;
+}
+$("saveL").onclick=()=>{
+  const name=$("listName").value.trim(),text=$("words").value.trim();
+  if(!name){smsg("목록 이름을 먼저 입력해 주세요.",1);$("listName").focus();return}
+  if(!text){smsg("저장할 단어가 없어요.",1);return}
+  const o=getLists(),had=name in o;o[name]=text;
+  if(putLists(o)){drawLists("u:"+name);smsg(had?"같은 이름의 목록을 덮어썼어요.":"저장했어요. (이 브라우저에만 저장돼요)")}else smsg("저장하지 못했어요. 브라우저 저장 설정을 확인해 주세요.",1);
+};
+function loadSel(quiet){
+  const v=$("listSel").value;if(!v){smsg("불러올 목록이 없어요.",1);return}
+  let text,name;
+  if(v[0]==="p"){const p=PRESETS[+v.slice(1)];text=p.words;name=p.name}
+  else{name=v.slice(2);text=getLists()[name]||""}
+  $("words").value=text;$("listName").value=name;refreshInfo();if(!quiet)smsg("불러왔어요.");
+}
+$("loadL").onclick=()=>loadSel(false);
+$("delL").onclick=()=>{
+  const v=$("listSel").value;if(!v){smsg("삭제할 목록이 없어요.",1);return}
+  if(v[0]==="p"){smsg("기본 목록은 파일 안에 들어 있어서 여기서 지울 수 없어요.",1);return}
+  const n=v.slice(2);if(!confirm(`'${n}' 목록을 삭제할까요?`))return;
+  const o=getLists();delete o[n];putLists(o);drawLists();smsg("삭제했어요.");
+};
+drawLists();
+if(PRESETS.length&&!$("words").value.trim())loadSel(true); /* 처음 열면 첫 번째 기본 목록을 자동으로 채움 */
+refreshInfo();
+</script>
+</body>
 </html>
